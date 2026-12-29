@@ -1,0 +1,26 @@
+name: Report something in a room
+description: Hateful, stolen or dangerous
+title: "Report: "
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Link to the file or the room
+    validations:
+      required: true
+  - type: dropdown
+    id: why
+    attributes:
+      label: What's wrong
+      options:
+        - It's mine, used without permission
+        - It's hateful
+        - It leads to a scam or something dangerous
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else
+      description: If it's yours, a link to the original helps.
