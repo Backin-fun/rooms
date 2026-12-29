@@ -37,7 +37,7 @@ Six files at a time, fifty things in a room. See a [finished example](example).
 ## From a terminal
 
 ```sh
-gh repo fork MuseumPad/rooms --clone && cd rooms
+gh repo fork Backin-fun/rooms --clone && cd rooms
 mkdir -p rooms/YOUR_COIN_ADDRESS/pictures
 cp ~/my-picture.png rooms/YOUR_COIN_ADDRESS/pictures/
 git add . && git commit -m "Hang a picture" && git push
