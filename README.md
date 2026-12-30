@@ -5,7 +5,7 @@ Every coin on Backin has a room in the museum. If a coin names your GitHub accou
 > [!NOTE]
 > Backin isn't open yet. The robot starts on opening day, and pull requests wait until then.
 
-![A finished room, with its pictures, its statues and its line](.github/room.jpg)
+![A finished room, with its pictures, its before and after, and its door](.github/room.jpg)
 
 *An example: Octo Ghost isn't a real coin.*
 
@@ -23,7 +23,8 @@ You never need rights here, and nobody else can touch your room.
 |---|---|---|
 | A picture for the wall | `pictures/any-name.png` | png, jpg, gif or webp, 250 KB |
 | Something new you made | `news/any-name.md` | 20 to 280 characters, with a link, or a picture of the same name next to it |
-| A line engraved in the room | `plaque/any-name.txt` | 3 to 80 characters |
+| Before and after | `before-after/any-name-before.png` and `before-after/any-name-after.png` | Two different pictures, 250 KB each, sent together |
+| Your project, explained | `about/about.md` | Three lines: `1.` what it is, `2.` who it's for, `3.` where to start |
 
 Six files at a time, fifty things in a room. See a [finished example](example).
 
